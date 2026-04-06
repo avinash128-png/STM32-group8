@@ -1,4 +1,3 @@
-#include<iostream.h>
 #include <Wire.h>
 #include <U8g2lib.h>
 #include <DHT.h>
